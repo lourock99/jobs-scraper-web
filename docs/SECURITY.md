@@ -13,7 +13,6 @@
 ## Secret & Server Boundaries
 
 - **Never expose the service role key:** Keep `SUPABASE_SERVICE_ROLE_KEY` strictly server-side. Never add a `NEXT_PUBLIC_` prefix (Next.js inlines `NEXT_PUBLIC_*` variables into client bundles).
-- **Thin validated API routes:** Validate request inputs in API routes before calling helpers in `src/lib/supabase/queries.ts`.
 - **Server-only PDF generation:** Keep `pdfkit` declared in `serverExternalPackages` and execute PDF generation strictly inside server API routes, never in Client Components.
 
 ## Untrusted Scraped Content
