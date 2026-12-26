@@ -17,3 +17,5 @@ Run everything from the repository root.
    - Preserve `next.config.ts` `canvas` aliases (webpack and Turbopack) and `pdfkit` in `serverExternalPackages`.
    - Guardrails: never prefix `SUPABASE_SERVICE_ROLE_KEY` with `NEXT_PUBLIC_`, never run schema migrations from this repo, and never deploy publicly without adding authentication and RLS.
 3. Report exactly what you ran and what it showed, including full compiler, lint, or build errors on failure.
+
+For scripted live verification against a local mock Supabase server, see `.agents/skills/verify-jobs-scraper-web/SKILL.md`.
