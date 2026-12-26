@@ -36,15 +36,13 @@ Job Scrapper Web is a Next.js application designed to help you track and manage 
 
 Follow these instructions to get a copy of the project up and running on your local machine for development and testing purposes.
 
-### Backend Setup (Crucial Prerequisite)
+### External backend boundary
 
-**This frontend application relies on a separate backend for job scraping, scoring, resume generation, and database operations.**
+This repository contains only the Next.js web interface. It does not include job scraping, LLM scoring, resume tailoring, or database schema migrations.
 
-1.  **Backend Repository**: The backend service is located at [Job Scraper](https://github.com/anandanair/job-scraper).
-2.  **Fork and Setup**: You **MUST** first fork this backend repository and follow its setup instructions to get the database and backend services running.
-3.  **Database**: The backend setup will create and manage the database required by this frontend application.
-
-Once the backend is successfully set up and running, you can proceed with setting up this frontend application.
+1. Set up the separate backend repository (`job-scraper`, upstream at [anandanair/job-scraper](https://github.com/anandanair/job-scraper)) first so it creates and populates the Supabase tables (`jobs`, `customized_resumes`, `base_resume`) and storage buckets (`resumes`, `personalized_resumes`).
+2. Point this app at that Supabase project through `.env.local`. Never run schema migrations from `jobs-scraper-web`.
+3. See [docs/FEATURE-MAP.md](docs/FEATURE-MAP.md) for verified routes, API handlers, Supabase modules, and localhost boundaries.
 
 ### Prerequisites
 
