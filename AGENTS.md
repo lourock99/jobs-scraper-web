@@ -2,7 +2,7 @@
 
 Companion Next.js frontend to the `job-scraper` Python backend (which owns the Supabase schema; never run schema migrations from this repo).
 
-- Principles: `docs/PRODUCT.md`, `docs/DESIGN.md`, `docs/SECURITY.md`.
+- Principles and feature map: `docs/PRODUCT.md`, `docs/DESIGN.md`, `docs/SECURITY.md`, `docs/FEATURE-MAP.md`.
 
 ## Non-Obvious Invariants
 - **Queries & types:** Put all Supabase queries in `src/lib/supabase/queries.ts` and canonical enums/types (`JobStatus`, `LegitimacyTier`) in `src/types.ts`. Suffix Client Components with `Client.tsx`.
